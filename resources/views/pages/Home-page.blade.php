@@ -1,0 +1,11 @@
+@extends('layout.app')
+@section('content')
+    @include('component.MenuBar')
+    @include('component.HeroSlider')
+    @include('component.ServicesSection')
+    @include('component.About')
+    @include('component.About2')
+    @include('component.Testimonial')
+    @include('component.CallToAction')
+    @include('component.Footer')
+@endsection
